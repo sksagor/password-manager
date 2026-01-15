@@ -1,0 +1,11 @@
+Backup source only:
+cd ~/Desktop && tar -czf password_manager_source.tar.gz -C "/Users/sam/Documents/SAM Task/Python Projects/PM" password_manager_project --exclude="__pycache__" --exclude="*.pyc" --exclude="build" --exclude="dist"
+
+Backup app only:
+cd ~/Desktop && tar -czf PasswordManager.app.tar.gz -C /Applications PasswordManager.app
+
+Backup data only (most important):
+cd ~/Desktop && tar -czf password_data.tar.gz -C ~ .password_manager
+
+Run this once to backup everything:
+cd ~/Desktop && mkdir PasswordManager_Full_Backup && cd PasswordManager_Full_Backup && cp -r "/Applications/PasswordManager.app" . && cp -r "/Users/sam/Documents/SAM Task/Python Projects/PM/password_manager_project" . && cp -r ~/.password_manager . 2>/dev/null || true && echo "✅ Full backup created on Desktop"

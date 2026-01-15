@@ -1,0 +1,24 @@
+PASSWORD MANAGER RESTORE INSTRUCTIONS
+=====================================
+
+1. INSTALL PYTHON:
+   brew install python@3.11
+
+2. INSTALL DEPENDENCIES:
+   pip install PyQt6 cryptography pyperclip pyinstaller
+
+3. RESTORE SOURCE:
+   Copy folder to: ~/Documents/SAM Task/Python Projects/PM/password_manager_project
+
+4. BUILD APP:
+   cd password_manager_project
+   pyinstaller --windowed --name="PasswordManager" main_pyqt.py
+
+5. INSTALL APP:
+   cp -r dist/PasswordManager.app /Applications/
+
+6. RESTORE YOUR DATA:
+   cp .password_manager/ ~/
+
+7. RUN:
+   open /Applications/PasswordManager.app
