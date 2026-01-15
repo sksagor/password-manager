@@ -9,14 +9,25 @@ __pycache__/
 build/
 dist/
 *.egg-info/
-
-# PyInstaller
 *.spec
+
+# Icons and Assets (optional - include if small)
+# icons/
+# *.icns
+
+# Sensitive Data - NEVER COMMIT!
+*.enc
+*.encrypted
+*.bin
+password_backup_*.txt
+data/
 
 # macOS
 .DS_Store
 
-# App data
-*.enc
-*.bin
-data/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
